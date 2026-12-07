@@ -8,7 +8,7 @@
   /* from the logo file: ink 22 20 15, orange 232 72 28, paper 245 242 235 */
   --ink: #16140f;
   --ink-2: #4a4740;      /* body text */
-  --ink-3: #7b7871;      /* labels, notes */
+  --ink-3: #6a675f;      /* labels, notes */
   --paper: #f5f2eb;
   --paper-2: #ece8df;    /* media wells */
   --card: #fbfaf6;
@@ -277,7 +277,7 @@ ul, ol { padding: 0; list-style: none; }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px clamp(24px, 3.4vw, 56px); }
 .step { border-top: 1px solid var(--ink); padding-top: 26px; }
 .step-n { font-size: 15px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.step h3 { margin-top: 56px; font-size: clamp(1.45rem, 2vw, 1.8rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.15; text-wrap: balance; }
+.step h3, .step h2 { margin-top: 56px; font-size: clamp(1.45rem, 2vw, 1.8rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.15; text-wrap: balance; }
 .step p { margin-top: 14px; font-size: 16.5px; line-height: 1.6; color: var(--ink-2); text-wrap: pretty; }
 
 /* ---------------------------------------------------------------- questions */
@@ -347,7 +347,7 @@ ul, ol { padding: 0; list-style: none; }
   font: 400 16px/1.4 var(--font); color: var(--ink); transition: border-color .2s, box-shadow .2s, background-color .2s;
   -webkit-appearance: none; appearance: none;
 }
-.input::placeholder, .textarea::placeholder { color: #a5a199; }
+.input::placeholder, .textarea::placeholder { color: #706d66; }
 .input:hover, .select:hover, .textarea:hover { border-color: var(--ink-3); }
 .input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--ink); background: #fff; box-shadow: 0 0 0 4px rgba(232, 72, 28, .14); }
 .select { padding-right: 46px; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2316140f' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 18px center; background-size: 16px; }
@@ -428,7 +428,7 @@ input[type="date"].input { line-height: 54px; }
   .work-item.feature .frame { aspect-ratio: 16 / 9; }
   .panel { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: minmax(0, 1fr); }
-  .step h3 { margin-top: 20px; }
+  .step h3, .step h2 { margin-top: 20px; }
   .faq-grid { grid-template-columns: minmax(0, 1fr); }
   .faq-grid .sec-head { position: static; }
   .foot-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }

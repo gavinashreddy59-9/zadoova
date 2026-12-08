@@ -16,6 +16,7 @@
     service: $("f-service"),
     pkg: $("f-package"),
     price: $("f-price"),
+    ref: $("f-ref"),
     pick: $("pick"),
     name: $("f-name"),
     whatsapp: $("f-whatsapp"),
@@ -207,17 +208,29 @@
     }
     // final values, a copy for the thank-you page, then the browser posts the form to Netlify
     update();
-    saveCopy();
+    var sent = new Date();
+    if (els.ref) els.ref.value = orderRef(sent);
+    saveCopy(sent);
     els.status.textContent = "";
     form.dataset.sending = "1";
     els.submit.disabled = true;
     els.submit.textContent = "Sending your order...";
   });
 
+  // an order number the customer and the studio both see: ZD-YYMMDD-XXXX (no 0/O or 1/I to misread)
+  function orderRef(d) {
+    var two = function (n) { return (n < 10 ? "0" : "") + n; };
+    var abc = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", tail = "";
+    for (var i = 0; i < 4; i++) tail += abc.charAt(Math.floor(Math.random() * abc.length));
+    return "ZD-" + String(d.getFullYear()).slice(2) + two(d.getMonth() + 1) + two(d.getDate()) + "-" + tail;
+  }
+
   // the thank-you page reads this to show the customer what they sent (this browser tab only)
-  function saveCopy() {
+  function saveCopy(sent) {
     try {
       sessionStorage.setItem("zadoova-order", JSON.stringify({
+        "Order number": els.ref ? els.ref.value : "",
+        "Sent": sent.toISOString(),
         "Rate card": Z.CARDS[currentCard()],
         "Service": els.service.value,
         "Package": els.pkg.value,

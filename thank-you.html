@@ -24,7 +24,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=20261208e">
+<link rel="stylesheet" href="assets/css/site.css?v=20261208i">
 <script>
   (function (d) {
     d.classList.add("js");
@@ -32,7 +32,7 @@
     window.addEventListener("load", function () { if (!window.Zadoova) d.classList.remove("js-motion"); });
   })(document.documentElement);
 </script>
-<script src="assets/js/site.js?v=20261208e" defer></script>
+<script src="assets/js/site.js?v=20261208i" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,45 +60,61 @@
       <div class="page-head">
         <p class="eyebrow rv">Order received</p>
         <h1 class="display rv" style="--d:1">Thank you, we have your order<span class="stop" aria-hidden="true"></span></h1>
-        <p class="lead rv" style="--d:2" id="ty-lead">Your brief is with us. Here is what happens next.</p>
+        <p class="lead rv" style="--d:2">Your brief is with us. Here is what happens next.</p>
       </div>
-      <div class="actions rv" style="--d:3"><a class="btn btn-ink" href="index.html">Back to the site</a><a class="btn btn-line" href="order.html">Place another order</a></div>
-      <div class="summary order-copy" id="order-copy" hidden>
-        <p class="k">Your order</p>
-        <p class="big" id="copy-price"></p>
-        <dl id="copy-list"></dl>
-        <button class="btn btn-sm copy-print" type="button" id="copy-print">Print or save as PDF</button>
+      <div class="ty-plain" id="ty-plain">
+        <div class="actions rv" style="--d:3"><a class="btn btn-ink" href="index.html">Back to the site</a><a class="btn btn-line" href="order.html">Place another order</a></div>
+        <ol class="steps">
+          <li class="step rv"><span class="step-n">01</span><h2>We message you on WhatsApp</h2><p>We confirm the package, the price and the timeline with you before any work starts.</p></li>
+          <li class="step rv" style="--d:1"><span class="step-n">02</span><h2>You share the footage</h2><p>Send your clips on WhatsApp or as a Google Drive link, if you have not already.</p></li>
+          <li class="step rv" style="--d:2"><span class="step-n">03</span><h2>We deliver in 24 hours</h2><p>Counted from when we have your footage and brief. Websites take 1 week. One revision is free.</p></li>
+        </ol>
+        <p class="price-foot rv">Did not hear from us within a few hours? Email <a class="link" href="mailto:avinashs29@zadoova.com">avinashs29@zadoova.com</a></p>
       </div>
-      <ol class="steps">
-        <li class="step rv"><span class="step-n">01</span><h2>We message you on WhatsApp</h2><p>We confirm the package, the price and the timeline with you before any work starts.</p></li>
-        <li class="step rv" style="--d:1"><span class="step-n">02</span><h2>You share the footage</h2><p>Send your clips on WhatsApp or as a Google Drive link, if you have not already.</p></li>
-        <li class="step rv" style="--d:2"><span class="step-n">03</span><h2>We deliver in 24 hours</h2><p>Counted from when we have your footage and brief. Websites take 1 week. One revision is free.</p></li>
-      </ol>
-      <p class="price-foot rv">Did not hear from us within a few hours? Email <a class="link" href="mailto:avinashs29@zadoova.com">avinashs29@zadoova.com</a></p>
+      <div class="ty-grid" id="ty-receipt" hidden>
+        <div class="ty-main">
+          <article class="receipt" aria-labelledby="rc-kind">
+            <header class="rc-head">
+              <img class="rc-logo" src="assets/brand/zadoova-logo-ink.png?v=20261208i" alt="Zadoova" width="153" height="30">
+              <div class="rc-meta">
+                <p class="rc-kind" id="rc-kind">Order confirmation</p>
+                <p class="rc-ref" id="rc-ref"></p>
+                <p class="rc-date" id="rc-date"></p>
+              </div>
+            </header>
+            <p class="rc-status"><b><span class="rc-dot" aria-hidden="true"></span>Received</b><span>We confirm the final price and timeline with you on WhatsApp before any work starts.</span></p>
+            <table class="rc-items">
+              <thead><tr><th scope="col">Item</th><th scope="col" class="num">Price</th></tr></thead>
+              <tbody><tr><td><b id="rc-pkg"></b><span id="rc-svc"></span></td><td class="num" id="rc-price"></td></tr></tbody>
+              <tfoot><tr><th scope="row">Total</th><td class="num" id="rc-total"></td></tr></tfoot>
+            </table>
+            <div class="rc-cols">
+              <section><h2 class="rc-h">Ordered by</h2><p class="rc-strong" id="rc-name"></p><p id="rc-wa"></p><p id="rc-mail"></p></section>
+              <section><h2 class="rc-h">Delivery</h2><p class="rc-strong" id="rc-when"></p><p id="rc-rule"></p></section>
+            </div>
+            <section class="rc-sec" id="rc-brief-wrap"><h2 class="rc-h">Brief</h2><p class="rc-brief" id="rc-brief"></p></section>
+            <section class="rc-sec" id="rc-link-wrap"><h2 class="rc-h">Footage or reference</h2><p><a class="rc-link" id="rc-link" target="_blank" rel="noopener"></a></p></section>
+            <footer class="rc-foot"><span>Zadoova, a creative studio in Bengaluru</span><span>zadoova.com</span><span>avinashs29@zadoova.com</span></footer>
+          </article>
+          <div class="rc-actions">
+            <button class="btn btn-ink" type="button" id="rc-print"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Save as PDF</button>
+            <a class="btn btn-line" href="order.html">Place another order</a>
+          </div>
+        </div>
+        <aside class="ty-side" aria-labelledby="ty-next">
+          <h2 class="ty-next" id="ty-next">What happens next</h2>
+          <ol class="ty-steps">
+            <li><span class="n">1</span><div><b>We message you on WhatsApp</b><p>We confirm the package, the price and the timeline before any work starts.</p></div></li>
+            <li><span class="n">2</span><div><b>You share the footage</b><p>Send your clips on WhatsApp or as a Google Drive link, if you have not already.</p></div></li>
+            <li><span class="n">3</span><div><b>We deliver</b><p>In 24 hours from when we have your footage and brief. Websites take 1 week. One revision is free.</p></div></li>
+          </ol>
+          <p class="ty-help">Did not hear from us within a few hours? Email <a class="link" href="mailto:avinashs29@zadoova.com">avinashs29@zadoova.com</a></p>
+          <a class="btn btn-line ty-home" href="index.html">Back to the site</a>
+        </aside>
+      </div>
     </div>
   </section>
 </main>
-<script>
-  /* shows the customer a copy of the order they just sent (saved by order.js in this browser tab) */
-  (function () {
-    var raw = null;
-    try { raw = sessionStorage.getItem("zadoova-order"); } catch (e) {}
-    if (!raw) return;
-    var o; try { o = JSON.parse(raw); } catch (e) { return; }
-    var list = document.getElementById("copy-list");
-    ["Rate card", "Service", "Package", "Name", "WhatsApp", "Email", "Deadline", "Brief", "Link"].forEach(function (k) {
-      if (!o[k]) return;
-      var row = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
-      dt.textContent = k;
-      dd.textContent = k === "Deadline" ? new Date(o[k] + "T00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : o[k];
-      row.appendChild(dt); row.appendChild(dd); list.appendChild(row);
-    });
-    document.getElementById("copy-price").textContent = o.Price || "Price on quote";
-    document.getElementById("order-copy").hidden = false;
-    document.getElementById("ty-lead").textContent = "Your brief is with us. Below is a copy of what you sent, and what happens next.";
-    document.getElementById("copy-print").addEventListener("click", function () { window.print(); });
-  })();
-</script>
 <div class="dark">
   <footer class="foot">
     <div class="wrap">
@@ -115,5 +131,6 @@
     </div>
   </footer>
 </div>
+<script src="assets/js/thanks.js?v=20261208i" defer></script>
 </body>
 </html>

@@ -169,7 +169,7 @@
     });
     D.querySelectorAll("[data-go-svc]").forEach(function (a) {
       a.addEventListener("click", function () {
-        state.card = "full"; state.svc = a.getAttribute("data-go-svc"); show(false);
+        state.card = a.getAttribute("data-go-card") || "full"; state.svc = a.getAttribute("data-go-svc"); show(false);
       });
     });
     show(false);

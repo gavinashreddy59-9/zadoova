@@ -47,8 +47,41 @@
     }
    ]
   },
-  "motion": {
+  "monthly": {
    "n": "02",
+   "label": "Monthly reel plans",
+   "title": [
+    "Monthly",
+    "reel plans"
+   ],
+   "badge": "First reels within 24 hours of each shoot",
+   "intro": "For restaurants, cafes, salons and shops. We plan the month with you, shoot at your place in 4K Apple Log and deliver finished Full kit reels all month.",
+   "rows": [
+    {
+     "name": "10 reels a month",
+     "desc": "1 shoot visit, 10 Full kit reels up to 30 s, a content plan",
+     "price": "10,999",
+     "unit": "/ month",
+     "recommended": false
+    },
+    {
+     "name": "15 reels a month",
+     "desc": "2 shoot visits, 15 Full kit reels up to 30 s, a content plan",
+     "price": "14,999",
+     "unit": "/ month",
+     "recommended": true
+    },
+    {
+     "name": "20 reels a month",
+     "desc": "3 shoot visits, 20 Full kit reels up to 30 s, a content plan",
+     "price": "18,999",
+     "unit": "/ month",
+     "recommended": false
+    }
+   ]
+  },
+  "motion": {
+   "n": "03",
    "label": "Motion graphics",
    "title": [
     "Motion",
@@ -88,7 +121,7 @@
    ]
   },
   "videography": {
-   "n": "03",
+   "n": "04",
    "label": "Videography",
    "title": [
     "Video",
@@ -121,7 +154,7 @@
    ]
   },
   "logos": {
-   "n": "04",
+   "n": "05",
    "label": "Logos and branding",
    "title": [
     "Logos",
@@ -154,7 +187,7 @@
    ]
   },
   "websites": {
-   "n": "05",
+   "n": "06",
    "label": "Websites",
    "title": [
     "Websites",
@@ -201,7 +234,7 @@
    ]
   },
   "model": {
-   "n": "06",
+   "n": "07",
    "label": "3D modelling",
    "title": [
     "3D",
@@ -241,7 +274,7 @@
    ]
   },
   "threed": {
-   "n": "07",
+   "n": "08",
    "label": "3D renders",
    "title": [
     "3D",
@@ -281,7 +314,7 @@
    ]
   },
   "interiors": {
-   "n": "08",
+   "n": "09",
    "label": "Interior design",
    "title": [
     "Interior",
@@ -321,7 +354,7 @@
    ]
   },
   "social": {
-   "n": "09",
+   "n": "10",
    "label": "Social media management",
    "title": [
     "Social media",
@@ -402,8 +435,41 @@
     }
    ]
   },
-  "motion": {
+  "monthly": {
    "n": "02",
+   "label": "Basic monthly reels",
+   "title": [
+    "Basic monthly",
+    "reels"
+   ],
+   "badge": "First reels within 24 hours of each shoot",
+   "intro": "We visit, shoot and send simple reels through the month: basic cuts, trims and music. Colour grading, SFX and captions come with the full kit.",
+   "rows": [
+    {
+     "name": "10 reels a month",
+     "desc": "1 shoot visit, basic cuts and music",
+     "price": "3,999",
+     "unit": "/ month",
+     "recommended": false
+    },
+    {
+     "name": "15 reels a month",
+     "desc": "2 shoot visits, basic cuts, music and simple text",
+     "price": "5,499",
+     "unit": "/ month",
+     "recommended": true
+    },
+    {
+     "name": "20 reels a month",
+     "desc": "2 shoot visits, basic cuts, music and simple captions",
+     "price": "6,999",
+     "unit": "/ month",
+     "recommended": false
+    }
+   ]
+  },
+  "motion": {
+   "n": "03",
    "label": "Basic motion graphics",
    "title": [
     "Basic motion",
@@ -436,7 +502,7 @@
    ]
   },
   "videography": {
-   "n": "03",
+   "n": "04",
    "label": "Basic video shoots",
    "title": [
     "Basic",
@@ -469,7 +535,7 @@
    ]
   },
   "logos": {
-   "n": "04",
+   "n": "05",
    "label": "Basic logos",
    "title": [
     "Basic",
@@ -502,7 +568,7 @@
    ]
   },
   "model": {
-   "n": "05",
+   "n": "06",
    "label": "Basic 3D modelling",
    "title": [
     "Basic",
@@ -535,7 +601,7 @@
    ]
   },
   "threed": {
-   "n": "06",
+   "n": "07",
    "label": "Basic 3D renders",
    "title": [
     "Basic",
@@ -568,7 +634,7 @@
    ]
   },
   "interiors": {
-   "n": "07",
+   "n": "08",
    "label": "Basic interior design",
    "title": [
     "Basic",
@@ -601,7 +667,7 @@
    ]
   },
   "social": {
-   "n": "08",
+   "n": "09",
    "label": "Basic social media",
    "title": [
     "Basic",
@@ -720,6 +786,13 @@
     "recommended": false
    },
    {
+    "name": "Monthly reel plans",
+    "desc": "",
+    "price": "10,999",
+    "unit": "/ month",
+    "recommended": false
+   },
+   {
     "name": "Motion graphics",
     "desc": "",
     "price": "1,999",
@@ -792,6 +865,13 @@
     "desc": "",
     "price": "149",
     "unit": "",
+    "recommended": false
+   },
+   {
+    "name": "Basic monthly reels",
+    "desc": "",
+    "price": "3,999",
+    "unit": "/ month",
     "recommended": false
    },
    {

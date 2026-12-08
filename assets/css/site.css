@@ -551,3 +551,42 @@ a.rc-link:hover { text-decoration-color: var(--ink); }
   .rc-items tbody tr, .rc-cols, .rc-sec { break-inside: avoid; }
   .rc-link { text-decoration: none; }
 }
+
+/* ---------------------------------------------------------------- monthly plans */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 36px); max-width: 1080px; margin: 0 auto; }
+.plan { display: flex; flex-direction: column; padding: clamp(28px, 3.6vw, 48px); border-radius: 28px; background: var(--card); border: 1px solid var(--line); color: var(--ink); }
+.plan.full { background: var(--ink); border-color: var(--ink); color: var(--d-1); box-shadow: 0 30px 60px -36px rgba(22, 20, 15, .55); }
+.plan-k { font-size: 14px; font-weight: 500; color: var(--ink-3); }
+.plan.full .plan-k { color: var(--orange); }
+.plan-name { margin-top: 12px; font-size: clamp(1.75rem, 2.6vw, 2.35rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.05; text-wrap: balance; }
+.plan-intro { margin-top: 14px; font-size: 16px; line-height: 1.55; color: var(--ink-2); text-wrap: pretty; }
+.plan.full .plan-intro { color: var(--d-2); }
+.plan-sizes { margin-top: 30px; border-top: 1px solid var(--line); }
+.plan.full .plan-sizes { border-top-color: var(--d-line); }
+.plan-sizes li { border-bottom: 1px solid var(--line); }
+.plan.full .plan-sizes li { border-bottom-color: var(--d-line); }
+.plan-sizes a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 18px 4px; border-radius: 12px; transition: background-color .25s; }
+.plan-sizes a:hover { background: var(--paper-2); }
+.plan.full .plan-sizes a:hover { background: rgba(245, 242, 235, .06); }
+.ps-n { font-size: 19px; font-weight: 500; letter-spacing: -.02em; line-height: 1.25; }
+.ps-d { display: block; margin-top: 3px; font-size: 14.5px; font-weight: 400; letter-spacing: 0; color: var(--ink-3); }
+.plan.full .ps-d, .plan.full .amt .unit { color: var(--d-3); }
+.plan.full .rec { color: var(--orange); }
+.plan .amt { font-size: 24px; }
+.plan.full .amt { color: var(--d-1); }
+.plan .inc { margin-top: 28px; gap: 12px; }
+.plan .inc li { font-size: 15.5px; }
+.plan .inc li:not(.no)::before { color: var(--orange); }
+.plan .inc li.no { color: var(--ink-3); }
+.plan.full .inc li.no { color: var(--d-3); }
+.plan .btn { margin-top: auto; width: 100%; }
+.plan .inc { margin-bottom: 34px; }
+.plans-note { max-width: 760px; margin: clamp(36px, 4vw, 56px) auto 0; text-align: center; font-size: 15px; line-height: 1.65; color: var(--ink-3); text-wrap: balance; }
+@media (max-width: 860px) {
+  .plans { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+}
+@media (max-width: 380px) {
+  .plan { padding: 24px 20px; border-radius: 22px; }
+  .ps-n { font-size: 17px; }
+  .plan .amt { font-size: 21px; }
+}

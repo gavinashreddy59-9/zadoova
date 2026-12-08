@@ -42,13 +42,15 @@
 
   var web = /website|store/i.test(o.Service || "");
   var monthly = /monthly/i.test(o.Service || "");
+  var launch = /launch/i.test(o.Service || "");
   if (o.Deadline) {
     var d = new Date(o.Deadline + "T00:00");
     set("rc-when", isNaN(d) ? o.Deadline : "By " + d.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }));
   } else {
-    set("rc-when", web ? "Within 1 week" : monthly ? "Through the month" : "Within 24 hours");
+    set("rc-when", web ? "Within 1 week" : launch ? "Around your opening date" : monthly ? "Through the month" : "Within 24 hours");
   }
   set("rc-rule", web ? "Counted from when we have your content and brief."
+    : launch ? "We plan the designs, shoot and posting dates with you on WhatsApp."
     : monthly ? "First reels within 24 hours of each shoot. We agree the shoot dates with you on WhatsApp."
     : "Counted from when we have your footage and brief.");
 

@@ -47,8 +47,41 @@
     }
    ]
   },
-  "monthly": {
+  "launch": {
    "n": "02",
+   "label": "Launch packages",
+   "title": [
+    "Launch",
+    "packages"
+   ],
+   "badge": "Planned around your opening date",
+   "intro": "For new restaurants, cafes and shops starting from scratch. We build your brand, set up your pages and fill them with reels and posts, so everything is ready the day you open.",
+   "rows": [
+    {
+     "name": "Brand start",
+     "desc": "Logo and brand kit, menu, 3 banner or standee designs, Instagram and Google profiles set up",
+     "price": "9,999",
+     "unit": "",
+     "recommended": false
+    },
+    {
+     "name": "Launch kit",
+     "desc": "Brand start, a launch shoot, 15 Full kit reels, 12 posts, a month of posting, Meta ads set up",
+     "price": "29,999",
+     "unit": "",
+     "recommended": true
+    },
+    {
+     "name": "Launch and grow, 3 months",
+     "desc": "Launch kit, a one page website, 3 months of reels and posting, Meta ads managed, monthly reports",
+     "price": "69,999",
+     "unit": "/ 3 months",
+     "recommended": false
+    }
+   ]
+  },
+  "monthly": {
+   "n": "03",
    "label": "Monthly reel plans",
    "title": [
     "Monthly",
@@ -81,7 +114,7 @@
    ]
   },
   "motion": {
-   "n": "03",
+   "n": "04",
    "label": "Motion graphics",
    "title": [
     "Motion",
@@ -121,7 +154,7 @@
    ]
   },
   "videography": {
-   "n": "04",
+   "n": "05",
    "label": "Videography",
    "title": [
     "Video",
@@ -154,7 +187,7 @@
    ]
   },
   "logos": {
-   "n": "05",
+   "n": "06",
    "label": "Logos and branding",
    "title": [
     "Logos",
@@ -187,7 +220,7 @@
    ]
   },
   "websites": {
-   "n": "06",
+   "n": "07",
    "label": "Websites",
    "title": [
     "Websites",
@@ -234,7 +267,7 @@
    ]
   },
   "model": {
-   "n": "07",
+   "n": "08",
    "label": "3D modelling",
    "title": [
     "3D",
@@ -274,7 +307,7 @@
    ]
   },
   "threed": {
-   "n": "08",
+   "n": "09",
    "label": "3D renders",
    "title": [
     "3D",
@@ -314,7 +347,7 @@
    ]
   },
   "interiors": {
-   "n": "09",
+   "n": "10",
    "label": "Interior design",
    "title": [
     "Interior",
@@ -354,7 +387,7 @@
    ]
   },
   "social": {
-   "n": "10",
+   "n": "11",
    "label": "Social media management",
    "title": [
     "Social media",
@@ -435,8 +468,41 @@
     }
    ]
   },
-  "monthly": {
+  "launch": {
    "n": "02",
+   "label": "Basic launch",
+   "title": [
+    "Basic",
+    "launch"
+   ],
+   "badge": "Planned around your opening date",
+   "intro": "A simple start for small eateries, cloud kitchens and shops: a clean logo, a menu, your Instagram set up and simple reels shot by us.",
+   "rows": [
+    {
+     "name": "Basic brand start",
+     "desc": "Basic logo, profile picture and cover, menu card, Instagram set up",
+     "price": "2,499",
+     "unit": "",
+     "recommended": false
+    },
+    {
+     "name": "Basic launch kit",
+     "desc": "Basic brand start, 2 banners, 10 basic reels shot by us, 8 posts, a month of posting",
+     "price": "7,999",
+     "unit": "",
+     "recommended": true
+    },
+    {
+     "name": "Basic launch, 3 months",
+     "desc": "Basic launch kit, then 10 basic reels, 8 posts and posting for 2 more months",
+     "price": "17,999",
+     "unit": "/ 3 months",
+     "recommended": false
+    }
+   ]
+  },
+  "monthly": {
+   "n": "03",
    "label": "Basic monthly reels",
    "title": [
     "Basic monthly",
@@ -469,7 +535,7 @@
    ]
   },
   "motion": {
-   "n": "03",
+   "n": "04",
    "label": "Basic motion graphics",
    "title": [
     "Basic motion",
@@ -502,7 +568,7 @@
    ]
   },
   "videography": {
-   "n": "04",
+   "n": "05",
    "label": "Basic video shoots",
    "title": [
     "Basic",
@@ -535,7 +601,7 @@
    ]
   },
   "logos": {
-   "n": "05",
+   "n": "06",
    "label": "Basic logos",
    "title": [
     "Basic",
@@ -568,7 +634,7 @@
    ]
   },
   "model": {
-   "n": "06",
+   "n": "07",
    "label": "Basic 3D modelling",
    "title": [
     "Basic",
@@ -601,7 +667,7 @@
    ]
   },
   "threed": {
-   "n": "07",
+   "n": "08",
    "label": "Basic 3D renders",
    "title": [
     "Basic",
@@ -634,7 +700,7 @@
    ]
   },
   "interiors": {
-   "n": "08",
+   "n": "09",
    "label": "Basic interior design",
    "title": [
     "Basic",
@@ -667,7 +733,7 @@
    ]
   },
   "social": {
-   "n": "09",
+   "n": "10",
    "label": "Basic social media",
    "title": [
     "Basic",
@@ -786,6 +852,13 @@
     "recommended": false
    },
    {
+    "name": "Launch packages",
+    "desc": "",
+    "price": "9,999",
+    "unit": "",
+    "recommended": false
+   },
+   {
     "name": "Monthly reel plans",
     "desc": "",
     "price": "10,999",
@@ -864,6 +937,13 @@
     "name": "Basic video editing",
     "desc": "",
     "price": "149",
+    "unit": "",
+    "recommended": false
+   },
+   {
+    "name": "Basic launch",
+    "desc": "",
+    "price": "2,499",
     "unit": "",
     "recommended": false
    },

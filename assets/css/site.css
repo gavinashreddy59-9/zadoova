@@ -595,3 +595,17 @@ a.rc-link:hover { text-decoration-color: var(--ink); }
 .work-media.shot.app { background: #f2eee8; } /* the app page colour, so the 16:10 clip sits in the 3:2 frame like its neighbour */
 .work-media.shot.app::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(22, 20, 15, .09); pointer-events: none; }
 .work-media.shot.app video { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* launch packages: three cards */
+.plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1240px; }
+.plan-k .rec { display: inline-flex; margin: 0 0 0 12px; }
+.plan-price { margin-top: 22px; }
+.plan-price .amt { font-size: clamp(2.1rem, 3vw, 2.7rem); letter-spacing: -.045em; }
+.plan-price .amt .cur { font-size: .7em; }
+.plan-price .amt .unit { font-size: 15px; }
+.plan.launch .plan-intro { margin-top: 12px; }
+.plan.launch .inc { margin-top: 26px; padding-top: 26px; border-top: 1px solid var(--line); }
+.plan.launch.full .inc { border-top-color: var(--d-line); }
+@media (max-width: 1100px) {
+  .plans.three { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+}

@@ -590,3 +590,8 @@ a.rc-link:hover { text-decoration-color: var(--ink); }
   .ps-n { font-size: 17px; }
   .plan .amt { font-size: 21px; }
 }
+
+/* work: app screen recording */
+.work-media.shot.app { background: #f2eee8; } /* the app page colour, so the 16:10 clip sits in the 3:2 frame like its neighbour */
+.work-media.shot.app::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(22, 20, 15, .09); pointer-events: none; }
+.work-media.shot.app video { display: block; width: 100%; height: 100%; object-fit: contain; }

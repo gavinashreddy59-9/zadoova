@@ -99,7 +99,10 @@
     var vio = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         var v = en.target;
-        if (en.isIntersecting && en.intersectionRatio >= 0.35) play(v);
+        if (en.isIntersecting && en.intersectionRatio >= 0.35) {
+          if (v.hasAttribute("data-restart") && v.paused) v.currentTime = 0; // show the opening again each time it comes into view
+          play(v);
+        }
         else if (!v.paused) v.pause();
       });
     }, { threshold: [0, 0.35] });

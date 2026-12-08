@@ -473,3 +473,15 @@ input[type="date"].input { line-height: 54px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* thank-you page: the customer's copy of their order */
+.order-copy { position: static; max-width: 640px; margin-top: clamp(40px, 5vw, 64px); }
+.order-copy[hidden] { display: none; }
+.order-copy dd { white-space: pre-line; overflow-wrap: anywhere; }
+.order-copy .copy-print { margin-top: 24px; background: var(--d-1); color: var(--ink); }
+@media print {
+  .top, .menu, .dark, .actions, .steps, .price-foot, .copy-print { display: none !important; }
+  .order-copy { background: #fff; color: #000; border: 1px solid #000; }
+  .order-copy .k, .order-copy dt { color: #444; }
+  .order-copy dl, .order-copy dl div { border-color: #ccc; }
+}

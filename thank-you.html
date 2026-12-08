@@ -60,9 +60,15 @@
       <div class="page-head">
         <p class="eyebrow rv">Order received</p>
         <h1 class="display rv" style="--d:1">Thank you, we have your order<span class="stop" aria-hidden="true"></span></h1>
-        <p class="lead rv" style="--d:2">Your brief is with us, and a copy of your order is on its way to your email. Here is what happens next.</p>
+        <p class="lead rv" style="--d:2" id="ty-lead">Your brief is with us. Here is what happens next.</p>
       </div>
       <div class="actions rv" style="--d:3"><a class="btn btn-ink" href="index.html">Back to the site</a><a class="btn btn-line" href="order.html">Place another order</a></div>
+      <div class="summary order-copy" id="order-copy" hidden>
+        <p class="k">Your order</p>
+        <p class="big" id="copy-price"></p>
+        <dl id="copy-list"></dl>
+        <button class="btn btn-sm copy-print" type="button" id="copy-print">Print or save as PDF</button>
+      </div>
       <ol class="steps">
         <li class="step rv"><span class="step-n">01</span><h2>We message you on WhatsApp</h2><p>We confirm the package, the price and the timeline with you before any work starts.</p></li>
         <li class="step rv" style="--d:1"><span class="step-n">02</span><h2>You share the footage</h2><p>Send your clips on WhatsApp or as a Google Drive link, if you have not already.</p></li>
@@ -72,6 +78,27 @@
     </div>
   </section>
 </main>
+<script>
+  /* shows the customer a copy of the order they just sent (saved by order.js in this browser tab) */
+  (function () {
+    var raw = null;
+    try { raw = sessionStorage.getItem("zadoova-order"); } catch (e) {}
+    if (!raw) return;
+    var o; try { o = JSON.parse(raw); } catch (e) { return; }
+    var list = document.getElementById("copy-list");
+    ["Rate card", "Service", "Package", "Name", "WhatsApp", "Email", "Deadline", "Brief", "Link"].forEach(function (k) {
+      if (!o[k]) return;
+      var row = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = k;
+      dd.textContent = k === "Deadline" ? new Date(o[k] + "T00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : o[k];
+      row.appendChild(dt); row.appendChild(dd); list.appendChild(row);
+    });
+    document.getElementById("copy-price").textContent = o.Price || "Price on quote";
+    document.getElementById("order-copy").hidden = false;
+    document.getElementById("ty-lead").textContent = "Your brief is with us. Below is a copy of what you sent, and what happens next.";
+    document.getElementById("copy-print").addEventListener("click", function () { window.print(); });
+  })();
+</script>
 <div class="dark">
   <footer class="foot">
     <div class="wrap">

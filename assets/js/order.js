@@ -1,6 +1,7 @@
 /* Zadoova order form: fills services and packages from data/prices.json, pre-selects from the link
    (order.html?card=basic&service=editing&package=...), keeps a live summary, checks the fields,
-   then lets the browser post the form to FormSubmit as a normal HTML form. */
+   then lets the browser post the form to Netlify Forms as a normal HTML form. Netlify saves the order,
+   emails it to the studio and opens thank-you.html, which shows the customer a copy of their order. */
 (function () {
   "use strict";
 
@@ -23,7 +24,6 @@
     brief: $("f-brief"),
     link: $("f-link"),
     consent: $("f-consent"),
-    next: $("next-url"),
     submit: $("submit-btn"),
     status: $("form-status"),
     sumPrice: $("sum-price"),
@@ -32,9 +32,6 @@
     sumPackage: $("sum-package"),
     sumBadge: $("sum-badge")
   };
-
-  // the thank-you address lives in one place, at the top of order.html
-  if (window.THANK_YOU_URL) els.next.value = window.THANK_YOU_URL;
 
   var data = null;
   var attempted = false;
@@ -208,14 +205,32 @@
       els.status.textContent = "The rate card did not load. Please refresh the page, or email avinashs29@zadoova.com.";
       return;
     }
-    // final values, then the browser posts the form to FormSubmit
+    // final values, a copy for the thank-you page, then the browser posts the form to Netlify
     update();
-    if (window.THANK_YOU_URL) els.next.value = window.THANK_YOU_URL;
+    saveCopy();
     els.status.textContent = "";
     form.dataset.sending = "1";
     els.submit.disabled = true;
     els.submit.textContent = "Sending your order...";
   });
+
+  // the thank-you page reads this to show the customer what they sent (this browser tab only)
+  function saveCopy() {
+    try {
+      sessionStorage.setItem("zadoova-order", JSON.stringify({
+        "Rate card": Z.CARDS[currentCard()],
+        "Service": els.service.value,
+        "Package": els.pkg.value,
+        "Price": els.price.value,
+        "Name": els.name.value.trim(),
+        "WhatsApp": els.whatsapp.value.trim(),
+        "Email": els.email.value.trim(),
+        "Deadline": els.deadline.value,
+        "Brief": els.brief.value.trim(),
+        "Link": els.link.value.trim()
+      }));
+    } catch (e) { /* private mode or storage off: the order still goes through */ }
+  }
 
   // coming back with the browser's back button
   window.addEventListener("pageshow", function () {

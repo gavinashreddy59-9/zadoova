@@ -206,15 +206,34 @@
       els.status.textContent = "The rate card did not load. Please refresh the page, or email avinashs29@zadoova.com.";
       return;
     }
-    // final values, a copy for the thank-you page, then the browser posts the form to Netlify
+    // final values, a copy for the thank-you page, then the order goes to Web3Forms, which emails it to the studio
     update();
     var sent = new Date();
     if (els.ref) els.ref.value = orderRef(sent);
+    var subject = document.getElementById("f-subject");
+    if (subject && els.ref) subject.value = "New order " + els.ref.value + " from zadoova.com";
     saveCopy(sent);
     els.status.textContent = "";
     form.dataset.sending = "1";
     els.submit.disabled = true;
     els.submit.textContent = "Sending your order...";
+    if (!window.fetch || !window.FormData) return; // old browsers: plain form post, Web3Forms redirects to thank-you.html
+    e.preventDefault();
+    var body = {};
+    new FormData(form).forEach(function (v, k) { body[k] = v; });
+    fetch(form.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(body)
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res || !res.success) throw new Error("not sent");
+      window.location.href = "thank-you.html";
+    }).catch(function () {
+      delete form.dataset.sending;
+      els.submit.disabled = false;
+      els.submit.textContent = "Send order";
+      els.status.textContent = "Your order did not go through. Please try again, or email avinashs29@zadoova.com.";
+    });
   });
 
   // an order number the customer and the studio both see: ZD-YYMMDD-XXXX (no 0/O or 1/I to misread)

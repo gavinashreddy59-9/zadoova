@@ -11,22 +11,22 @@
    "intro": "Every reel is a full kit: edited, colour graded, sound mixed, captioned and finished with a cover thumbnail.",
    "rows": [
     {
-     "name": "Reel kit, up to 30 seconds",
-     "desc": "Clean cuts, colour grade, SFX, captions, thumbnail and a brain-tested hook",
+     "name": "Reel kit, 20 to 40 seconds",
+     "desc": "Colour grade, beat-mapped cuts, speed ramps, SFX, captions, cover and a tested hook",
      "price": "449",
      "unit": "",
      "recommended": false
     },
     {
-     "name": "Reel kit, up to 60 seconds",
-     "desc": "Adds B-roll and beat-mapped cuts",
-     "price": "899",
+     "name": "Reel kit, 40 seconds to 1 minute",
+     "desc": "The same kit, for longer reels",
+     "price": "649",
      "unit": "",
      "recommended": false
     },
     {
      "name": "Premium reel kit",
-     "desc": "Motion graphics, speed ramps, sound design",
+     "desc": "Motion graphics, custom titles and full sound design",
      "price": "1,799",
      "unit": "",
      "recommended": false
@@ -39,11 +39,25 @@
      "recommended": false
     },
     {
-     "name": "8 reel kits a month",
-     "desc": "60 second kits, one revision each",
-     "price": "5,999",
+     "name": "10 reel kits",
+     "desc": "₹425 a reel, normal price ₹4,490",
+     "price": "4,250",
      "unit": "",
      "recommended": true
+    },
+    {
+     "name": "15 reel kits",
+     "desc": "₹410 a reel, normal price ₹6,735",
+     "price": "6,150",
+     "unit": "",
+     "recommended": false
+    },
+    {
+     "name": "20 reel kits",
+     "desc": "₹395 a reel, normal price ₹8,980",
+     "price": "7,900",
+     "unit": "",
+     "recommended": false
     }
    ]
   },
@@ -92,22 +106,22 @@
    "rows": [
     {
      "name": "10 reels a month",
-     "desc": "1 shoot visit, 10 Full kit reels up to 30 s, a content plan",
-     "price": "10,999",
+     "desc": "1 shoot of 5 hours, 10 Full kit reels of 20 to 40 s, a content plan",
+     "price": "10,249",
      "unit": "/ month",
      "recommended": false
     },
     {
      "name": "15 reels a month",
-     "desc": "2 shoot visits, 15 Full kit reels up to 30 s, a content plan",
-     "price": "14,999",
+     "desc": "1 shoot of 5 hours, 15 Full kit reels of 20 to 40 s, a content plan",
+     "price": "12,149",
      "unit": "/ month",
      "recommended": true
     },
     {
      "name": "20 reels a month",
-     "desc": "3 shoot visits, 20 Full kit reels up to 30 s, a content plan",
-     "price": "18,999",
+     "desc": "2 shoots of 5 hours, 20 Full kit reels of 20 to 40 s, a content plan",
+     "price": "19,898",
      "unit": "/ month",
      "recommended": false
     }
@@ -161,12 +175,19 @@
     "shoots"
    ],
    "badge": "Delivered in 24 hours after the shoot",
-   "intro": "Shot in 4K Apple Log on iPhone 18 Pro Max, then colour graded in house. Anywhere in Bengaluru.",
+   "intro": "Filmed in 4K Apple Log on iPhone 18 Pro Max or a professional camera, anywhere in Bengaluru. Add edits per reel, from ₹449.",
    "rows": [
     {
-     "name": "Half day, 4 hours",
-     "desc": "Shot planning, direction, 2 graded reels",
-     "price": "6,999",
+     "name": "iPhone shoot, 5 hours",
+     "desc": "iPhone 18 Pro Max, gimbal, tripods and mics, footage only",
+     "price": "5,999",
+     "unit": "",
+     "recommended": true
+    },
+    {
+     "name": "Camera shoot, 5 hours",
+     "desc": "Professional camera, gimbal, tripods and mics, footage only",
+     "price": "8,999",
      "unit": "",
      "recommended": false
     },
@@ -175,7 +196,7 @@
      "desc": "Highlight film, colour grade, sound mix",
      "price": "12,999",
      "unit": "",
-     "recommended": true
+     "recommended": false
     },
     {
      "name": "Event coverage",
@@ -861,7 +882,7 @@
    {
     "name": "Monthly reel plans",
     "desc": "",
-    "price": "10,999",
+    "price": "10,249",
     "unit": "/ month",
     "recommended": false
    },
@@ -875,7 +896,7 @@
    {
     "name": "Videography",
     "desc": "",
-    "price": "6,999",
+    "price": "5,999",
     "unit": "",
     "recommended": false
    },
